@@ -3,28 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Library</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Library App</title>
     <script src="javascript.js" defer></script>
+    <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
+
     <div class="header">
         <button class="btn-add">Add Book</button>
     </div>
-    <div class="main">
-        <div class="card">
-            <div class="container">
-                <h4 class="title"><b>Book Title</b></h4>
-                <p class="author"><em>by Author</em></p>
-                <p class="pages">total pages</p>
-                <label class="switch">
-                    <input type="checkbox">
-                    <span class="slider round"></span>
-                    <div class="toggle-read">Read</div>
-                </label>
-                <button class="btn-delete">Delete</button>
+
+    <dialog>
+        <form>
+            <div class="form-cont">
+                <label for="title">Title</label>
+                <input type="text" id="title" required>
             </div>
-        </div>
-    </div>
+
+            <div class="form-cont">
+                <label for="author">Author</label>
+                <input type="text" id="author" required>
+            </div>
+
+            <div class="form-cont">
+                <label for="pages">Pages</label>
+                <input type="text" id="pages" required>
+            </div>
+
+            <div>
+                <input type="checkbox" id="read">
+                <label for="read">Read</label>
+            </div>
+
+            <div class="form-buttons">
+                <button class="btn-confirm" type="submit">Add Book</button>
+                <button class="btn-cancel" type="button">Cancel</button>
+            </div>
+        </form>
+    </dialog>
+
+    <div class="main"></div>
+
 </body>
 </html>
